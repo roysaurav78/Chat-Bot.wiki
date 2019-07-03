@@ -1,1 +1,1 @@
-Welcome to the Chat-Bot wiki!
+![](https://github.com/roysaurav78/Chat-Bot/blob/master/2.PNG)
